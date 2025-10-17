@@ -15,6 +15,19 @@ You can load a PDF, embed its text, and query it intelligently using the **LLaMA
 
 ---
 
+## 🧰 Tech Stack
+
+| Component | Library / Tool |
+|------------|----------------|
+| **LLM** | LLaMA 3.3 (via Groq API) |
+| **Framework** | LangChain |
+| **Embeddings** | SentenceTransformers |
+| **Vector Store** | FAISS |
+| **Data Source** | PDF Documents |
+| **Runtime** | Python 3.10+ |
+
+---
+
 ## ⚙️ Installation
 
 ```bash
@@ -65,6 +78,14 @@ simple-rag-llama-groq/
 ├── .gitignore
 └── Simple_Rag_Application.ipynb
 ```
+
+## 🧠 Future Enhancements
+
+- 🖥️ Streamlit web UI
+- 📂 Support for multiple document formats (txt, docx)
+- 🧾 Persistent FAISS storage
+- 🧍 Add chat memory with conversational context
+- ☁️ Optional cloud vector storage with ChromaDB or Pinecone
 
 ---
 
