@@ -15,23 +15,59 @@ You can load a PDF, embed its text, and query it intelligently using the **LLaMA
 
 ---
 
-## 🧰 Tech Stack
+## ⚙️ Installation
 
-| Component | Library / Tool |
-|------------|----------------|
-| **LLM** | LLaMA 3.3 (via Groq API) |
-| **Framework** | LangChain |
-| **Embeddings** | SentenceTransformers |
-| **Vector Store** | FAISS |
-| **Data Source** | PDF Documents |
-| **Runtime** | Python 3.10+ |
+```bash
+git clone https://github.com/<your-username>/simple-rag-llama-groq.git
+cd simple-rag-llama-groq
+pip install -r requirements.txt
+```
+
+Create a `.env` file with:
+```
+GROQ_API_KEY=your_api_key_here
+```
+
+> Get your API key at [https://console.groq.com](https://console.groq.com)
 
 ---
 
-## ⚙️ Installation
+## 🧠 How to Run
 
-Clone the repository:
-
+**Option 1 – Notebook:**
 ```bash
-git clone https://github.com/[Tharindu-Pathum]/simple-rag-llama-groq.git
-cd simple-rag-llama-groq
+jupyter notebook Simple_Rag_Application.ipynb
+```
+
+**Option 2 – Python Script:**
+```bash
+python app.py
+```
+
+---
+
+## 📘 Example Usage
+
+```text
+Enter your query: What is this document about?
+🧠 Answer: The document explains retrieval-augmented generation using Groq and LLaMA models.
+```
+
+---
+
+## 🧩 Project Structure
+
+```
+simple-rag-llama-groq/
+├── README.md
+├── requirements.txt
+├── app.py
+├── .gitignore
+└── Simple_Rag_Application.ipynb
+```
+
+---
+
+## 🪪 License
+
+MIT License © 2025 <Your Name>
