@@ -31,7 +31,7 @@ You can load a PDF, embed its text, and query it intelligently using the **LLaMA
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/<your-username>/simple-rag-llama-groq.git
+git clone https://github.com/Tharindu-Pathum/Simple-RAG-Application-with-LLaMA-on-Groq
 cd simple-rag-llama-groq
 pip install -r requirements.txt
 ```
